@@ -1,0 +1,300 @@
+/* ------------------- GENERAL ------------------- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #ffd078;
+    color: #03071e; /* Dark text */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3, h4, h5 {
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* ------------------- HEADER ------------------- */
+.top-header {
+    background-color: #370617;
+    color: #ffd078;
+    font-size: 14px;
+    padding: 5px 0;
+    text-align: center;
+}
+
+.top-header a {
+    color: #ffba08;
+    margin: 0 10px;
+}
+
+/* ------------------- NAVBAR ------------------- */
+.navbar {
+    background-color: #6a040f;
+    padding: 10px 15px;
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #faa307 !important;
+}
+
+.navbar-toggler {
+    border-color: #ffba08;
+}
+
+.navbar-toggler-icon {
+    color: #ffba08;
+}
+
+/* ------------------- HERO SECTION ------------------- */
+.hero-section {
+    background: url('../images/hero-bg.jpg') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffd078;
+    position: relative;
+}
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(3,7,30,0.5);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero-section .btn {
+    background-color: #d00000;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.hero-section .btn:hover {
+    background-color: #e85d04;
+}
+
+/* ------------------- SERVICES SECTION ------------------- */
+.services-section {
+    background-color: #ffd078;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.service-card {
+    background-color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 20px;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.service-card h4 {
+    color: #9d0208;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+}
+
+/* ------------------- GALLERY SECTION ------------------- */
+.gallery-section {
+    padding: 60px 0;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* ------------------- CONTACT FORM ------------------- */
+.contact-section {
+    background-color: #ffba08;
+    padding: 60px 0;
+    color: #03071e;
+}
+
+.contact-section h2 {
+    margin-bottom: 30px;
+}
+
+.contact-section input, 
+.contact-section textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact-section button {
+    background-color: #d00000;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-section button:hover {
+    background-color: #e85d04;
+}
+
+/* ------------------- FOOTER ------------------- */
+.footer {
+    background-color: #370617;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer a {
+    color: #ffba08;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer a:hover {
+    color: #faa307;
+}
+
+/* ------------------- RESPONSIVE ------------------- */
+@media (max-width: 992px) {
+    .hero-section h1 {
+        font-size: 36px;
+    }
+    .hero-section p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: 60vh;
+    }
+    .service-card img {
+        height: 180px;
+    }
+    .gallery-item img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 28px;
+    }
+    .hero-section p {
+        font-size: 16px;
+    }
+    .service-card img {
+        height: 150px;
+    }
+    .gallery-item img {
+        height: 150px;
+    }
+}
+
+/* Style Read More button */
+.hero-section .btn,
+.about-section .btn {
+    display: inline-block; /* ensures it behaves like a block inside container */
+    margin-top: 15px;      /* space above button */
+    padding: 10px 20px;    /* button padding */
+    font-size: 16px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Make button full-width on small screens */
+@media (max-width: 576px) {
+    .hero-section .btn,
+    .about-section .btn {
+        width: 100%;       /* full width on mobile */
+        font-size: 18px;   /* slightly bigger for touch */
+        padding: 12px 0;
+    }
+}
+
+
+/* Make Read More button size consistent and centered */
+.card .btn {
+    display: inline-block;  /* Ensures button doesn't stretch full width */
+    margin: 10px 0;         /* Adds some spacing above and below */
+    padding: 8px 12px;      /* Adjust padding for mobile */
+    font-size: 14px;        /* Adjust text size for small screens */
+    text-align: center;
+}
